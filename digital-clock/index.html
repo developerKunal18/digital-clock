@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Digital Clock</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card" id="app">
+    <div class="top">
+      <h1>Digital Clock</h1>
+      <div class="controls">
+        <select id="tzSelect" class="select" title="Timezone"></select>
+        <button id="toggle24" class="btn">24-hour</button>
+        <button id="themeBtn" class="btn">Dark</button>
+      </div>
+    </div>
+
+    <div class="time" aria-live="polite">
+      <div class="clock" id="timeDisplay">00:00:00</div>
+      <div class="ampm" id="ampm">AM</div>
+    </div>
+
+    <div class="date" id="dateDisplay">Monday, January 1, 2000</div>
+
+    <div class="footer">
+      <div class="muted">Local time shown — change timezone to preview others</div>
+      <div class="muted">Updated every second</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
